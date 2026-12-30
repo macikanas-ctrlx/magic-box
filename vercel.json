@@ -1,0 +1,20 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/prices",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/power",
+      "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/cron/emails",
+      "schedule": "20 * * * *"
+    },
+    {
+      "path": "/api/cron/brightness",
+      "schedule": "*/10 * * * *"
+    }
+  ]
+}

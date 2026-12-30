@@ -1,0 +1,17 @@
+{
+  "base_url": "https://3dalytus.lt",
+  "key": "PASTE_KOMPAS_KEY_HERE",
+  "poll_sec": 45,
+  "device_pid": "jdj6ccklup7btq3a",
+  "tuya": {
+    "region": "eu",
+    "access_id": "ckju3ftgpvak888ryxwm",
+    "access_secret": "PASTE_TUYA_ACCESS_SECRET_HERE"
+  },
+  "devices": [],
+  "player": {
+    "process": "",
+    "restart_cmd": "",
+    "launch_cmd": ""
+  }
+}

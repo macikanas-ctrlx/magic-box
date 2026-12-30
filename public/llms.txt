@@ -1,0 +1,23 @@
+# Magic Box
+
+> Magic Box – 69 m² L formos 3D LED reklamos ekranas Alytuje, Naujosios ir Žuvinto g. sankryžoje prie Alytaus arenos (Naujoji g. 52). Reklamą galima užsakyti internetu, mokama už parodymus.
+
+## Pagrindiniai faktai
+- Ekranas: L formos kampinis LED ekranas, 90° kampu, 69 m² (14,4 × 4,8 m), 2160 × 720 px, pikselių žingsnis 6,7 mm.
+- Kampas (sulenkimas) turinio faile yra ties 720 px: šoninė dalis 0–720 px, priekinė dalis 720–2160 px. Apsauginė kampo juosta – 648–792 px.
+- Aukštis nuo žemės: 8,6–13,4 m.
+- Vieta: Naujosios ir Žuvinto g. sankryža, Alytus, Lietuva.
+- Eismo srautas: 19 278 automobiliai per parą (MetroCount eismo skaitikliai, Naujoji g., 2026 m., darbo diena). Pikai 07–08 ir 16–17 val.
+- Veikimo laikas: kasdien 06–22 val. Ciklas: 12 vietų po 10 s (2 min.).
+- Kaina: mokama už parodymus. Paketai: 1200, 1800 arba 3600 parodymų per savaitę. Visas ekranas su 1800 parodymų – apie 540 € per savaitę be PVM (tiksli kaina rodoma užsakymo puslapyje).
+- Proof-of-play: grotuvas registruoja kiekvieną parodymą; klientas mato ataskaitą savo paskyroje.
+- Failai: 2160 × 720 px, MP4 (H.264), JPG arba PNG, iki 100 MB.
+
+## Puslapiai
+- [Pagrindinis](https://3dalytus.lt/): apie ekraną, faktai, dažni klausimai.
+- [Užsakymas](https://3dalytus.lt/portalas): pasirinkti parodymų paketą, įkelti failą, apmokėti kortele.
+- [Reikalavimai failams](https://3dalytus.lt/portalas/reikalavimai): matmenys, formatai, kampo zona.
+- [Tinklaraštis](https://3dalytus.lt/tinklarastis): straipsniai apie lauko reklamą ir LED ekranus.
+
+## Kontaktai
+- El. paštas: info@3dalytus.lt
