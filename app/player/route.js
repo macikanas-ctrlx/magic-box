@@ -257,6 +257,24 @@ const PLAYER_JS = String.raw`
   refresh().then(run);
   setInterval(refresh, 5 * 1000);
   setInterval(flush, 60 * 1000);
+  // Watchdog: some players (Samsung Tizen S-Player) stop a clip after one play and
+  // ignore the loop property, leaving a frozen/black frame. Every 2s, if the visible
+  // video has ended or stalled, restart it so a single looping ad never gets stuck.
+  var wdLast = -1, wdStuck = 0;
+  setInterval(function () {
+    try {
+      var v = visible;
+      if (!v || v.tagName !== 'VIDEO' || !v.getAttribute('data-u')) { wdLast = -1; wdStuck = 0; return; }
+      if (v.ended) { try { v.currentTime = 0; var p0 = v.play(); if (p0 && p0.catch) p0.catch(function () {}); } catch (e) {} return; }
+      var ct = v.currentTime || 0;
+      if (!v.paused && Math.abs(ct - wdLast) < 0.05) { wdStuck++; } else { wdStuck = 0; }
+      wdLast = ct;
+      if (v.paused || wdStuck >= 3) {
+        try { if (v.currentTime >= (v.duration || 1) - 0.1) v.currentTime = 0; var p1 = v.play(); if (p1 && p1.catch) p1.catch(function () {}); } catch (e) {}
+        wdStuck = 0;
+      }
+    } catch (e) {}
+  }, 2000);
   function flushBeacon() {
     try {
       if (curIt) { var pl = (Date.now() - curStarted) / 1000, dd = curIt.duration; if (pl >= Math.min(dd, 10) * 0.8) { count(curIt, Math.min(pl, dd)); curIt = null; } }
