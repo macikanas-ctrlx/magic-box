@@ -162,7 +162,7 @@ const PLAYER_JS = String.raw`
       el.src = s;
       try { el.load(); } catch (e) {}
     }
-    // Tizen/S-Player safety: some players ignore the `loop` property. When a clip
+    // Tizen/S-Player safety: some players ignore the loop property. When a clip
     // ends while it is meant to loop, restart it ourselves so a single looping ad
     // never freezes on its last frame.
     if (!el.getAttribute('data-loopfix')) {
